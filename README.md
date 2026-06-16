@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦈 Fiscarelli
+# 🦈 Fiscarelli 🦈
 
 ### Software Developer • ERP Specialist
 
