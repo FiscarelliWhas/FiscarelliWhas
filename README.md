@@ -20,7 +20,7 @@
 
 ☕ Desenvolvimento Backend com Java
 
-🎓 Estudante de Ciência da Computação
+🎓 Ciência da Computação | Analise e Desenvolvimento de Sistemas 
 
 📍 Ribeirão Preto - BR
 
